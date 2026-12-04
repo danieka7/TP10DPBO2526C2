@@ -88,7 +88,7 @@ class DevelopersViewModel {
         if ($template === false) {
             throw new RuntimeException("View tidak ditemukan: {$viewPath}");
         }
-        return strtr($template, $replacements);
+        return str_replace(array_keys($replacements), array_values($replacements), $template);
     }
 
     // pesan error untuk ditampilkan di view, kosong jika tidak ada error
