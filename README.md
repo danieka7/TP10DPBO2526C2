@@ -1,7 +1,7 @@
 # Tugas Praktikum 10 - Desain Pemrograman Berorientasi Objek
 
 ## Janji
-Saya **Dani Eka Saputra** dengan NIM **2501158** mengerjakan Tugas Praktikum 9 pada Mata Kuliah Desain Pemrograman Berorientasi Objek untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
+Saya **Dani Eka Saputra** dengan NIM **2501158** mengerjakan Tugas Praktikum 10 pada Mata Kuliah Desain Pemrograman Berorientasi Objek untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
 
 
 Aplikasi web PHP untuk mengelola data **toko game**: developer, game, player, dan riwayat pembelian. Aplikasi dibangun dengan pola **Model–View–ViewModel (MVVM)**. Keempat entitas memiliki fitur CRUD lengkap: tambah, lihat daftar, ubah (form terisi data lama), dan hapus.
