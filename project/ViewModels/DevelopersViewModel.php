@@ -1,8 +1,6 @@
 <?php
 
-require_once __DIR__ . '/BaseViewModel.php';
-
-class DevelopersViewModel extends BaseViewModel {
+class DevelopersViewModel {
     public function __construct(private DevelopersModel $model) {}
 
     // menampilkan halaman daftar developer dalam bentuk tabel
@@ -78,6 +76,24 @@ class DevelopersViewModel extends BaseViewModel {
                 : 'Gagal menghapus developer.';
         }
         return null;
+    }
+    // mencegah XSS saat data dari database ditampilkan di HTML
+    private function escape(string $value): string {
+        return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+    }
+
+    // membaca file template lalu mengganti placeholder {{...}} dengan nilainya
+    private function renderView(string $viewPath, array $replacements): string {
+        $template = file_get_contents($viewPath);
+        if ($template === false) {
+            throw new RuntimeException("View tidak ditemukan: {$viewPath}");
+        }
+        return strtr($template, $replacements);
+    }
+
+    // pesan error untuk ditampilkan di view, kosong jika tidak ada error
+    private function errorHtml(string $error): string {
+        return $error !== '' ? '<p class="error" role="alert">' . $this->escape($error) . '</p>' : '';
     }
 }
 ?>
