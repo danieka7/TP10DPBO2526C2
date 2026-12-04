@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}} - Game Store</title>
+    <link rel="stylesheet" href="Views/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <span class="brand">Game Store</span>
+        <a href="index.php?entity=developers">Developer</a>
+        <a href="index.php?entity=games">Game</a>
+        <a href="index.php?entity=players">Player</a>
+        <a href="index.php?entity=purchases" class="active">Pembelian</a>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>{{page_title}}</h1>
+        </div>
+
+        {{error}}
+
+        <form method="post" action="{{form_action}}" class="form">
+            <label for="player_id">Player</label>
+            <select id="player_id" name="player_id" required>
+                {{player_options}}
+            </select>
+
+            <label for="game_id">Game</label>
+            <select id="game_id" name="game_id" required>
+                {{game_options}}
+            </select>
+
+            <label for="purchase_date">Tanggal Pembelian</label>
+            <input type="datetime-local" id="purchase_date" name="purchase_date" value="{{purchase_date}}" required>
+
+            <div class="form-actions">
+                <button type="submit" class="button">Simpan</button>
+                <a href="index.php?entity=purchases" class="button button-secondary">Batal</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

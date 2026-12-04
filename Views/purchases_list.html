@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}} - Game Store</title>
+    <link rel="stylesheet" href="Views/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <span class="brand">Game Store</span>
+        <a href="index.php?entity=developers">Developer</a>
+        <a href="index.php?entity=games">Game</a>
+        <a href="index.php?entity=players">Player</a>
+        <a href="index.php?entity=purchases" class="active">Pembelian</a>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>{{page_title}}</h1>
+            <a class="button" href="index.php?entity=purchases&action=create">+ Tambah Pembelian</a>
+        </div>
+
+        {{error}}
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Player</th>
+                        <th>Game</th>
+                        <th>Tanggal Pembelian</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{purchase_rows}}
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
