@@ -228,4 +228,6 @@ INSERT INTO purchases (player_id, game_id, purchase_date) VALUES
 ```
 
 ## Dokumentasi
-_Tambahkan link video demo CRUD di sini._
+https://github.com/user-attachments/assets/8cfccb2c-a4bc-4752-a41d-c962f69b21b1
+
+
